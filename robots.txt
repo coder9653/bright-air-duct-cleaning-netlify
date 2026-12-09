@@ -1,4 +1,0 @@
-User-agent: *
-Allow: /
-
-Sitemap: https://the-window-shop-of-north-indy.netlify.app/sitemap.xml
